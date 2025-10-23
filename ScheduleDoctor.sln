@@ -5,6 +5,10 @@ VisualStudioVersion = 17.14.36401.2 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScheduleDoctor", "ScheduleDoctor\ScheduleDoctor.csproj", "{322C733A-037F-4B4B-9A73-1746D100AA32}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScheduleDoctor.Core", "ScheduleDoctor.Core\ScheduleDoctor.Core.csproj", "{18CE59EF-79AA-4B33-9185-0D2B6F93FA7B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScheduleDoctor.Domain", "ScheduleDoctor.Domain\ScheduleDoctor.Domain.csproj", "{AD197A36-1633-4EC7-9EAA-EC87115EACFD}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +19,14 @@ Global
 		{322C733A-037F-4B4B-9A73-1746D100AA32}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{322C733A-037F-4B4B-9A73-1746D100AA32}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{322C733A-037F-4B4B-9A73-1746D100AA32}.Release|Any CPU.Build.0 = Release|Any CPU
+		{18CE59EF-79AA-4B33-9185-0D2B6F93FA7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{18CE59EF-79AA-4B33-9185-0D2B6F93FA7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{18CE59EF-79AA-4B33-9185-0D2B6F93FA7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{18CE59EF-79AA-4B33-9185-0D2B6F93FA7B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AD197A36-1633-4EC7-9EAA-EC87115EACFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD197A36-1633-4EC7-9EAA-EC87115EACFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD197A36-1633-4EC7-9EAA-EC87115EACFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD197A36-1633-4EC7-9EAA-EC87115EACFD}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
