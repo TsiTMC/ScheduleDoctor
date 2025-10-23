@@ -19,6 +19,15 @@ namespace ScheduleDoctor.Persistence.EF
         {
             modelBuilder.Entity<AppointmentPatient>()
                 .HasKey(ap => new { ap.PatientId, ap.AppointmentId });
+
+            // Seed data lookup data
+            modelBuilder.Entity<Status>().HasData(
+                new Status { Id = 1, Caption = "Scheduled" },
+                new Status { Id = 2, Caption = "Checked-in" },
+                new Status { Id = 3, Caption = "Completed" },
+                new Status { Id = 4, Caption = "Canceled" },
+                new Status { Id = 5, Caption = "No Show" }
+            );
         }
     }
 }

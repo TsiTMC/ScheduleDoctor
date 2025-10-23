@@ -27,4 +27,7 @@ dotnet ef migrations add InitialEFSetup --project ..\ScheduleDoctor.Persistence
 dotnet ef database update --project ..\ScheduleDoctor.Persistence
 
 
+## Not completed. Not currently in a useful state
+Creating a CLI client,
+finishing all entity controllers
 

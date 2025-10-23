@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using ScheduleDoctor.Core.Repos;
+using ScheduleDoctor.Core.Repos.Abstractions;
 using ScheduleDoctor.Domain;
 using ScheduleDoctor.Test.Helpers;
 

@@ -30,5 +30,5 @@
 
 ## Status
 - Id
-- Caption (Scheduled, Checked-In, In Progress, Completed, Cancelled, No-Show)
+- Caption (Scheduled, Checked-In, Completed, Cancelled, No-Show)
 
