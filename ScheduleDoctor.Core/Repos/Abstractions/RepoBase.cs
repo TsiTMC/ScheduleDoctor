@@ -1,7 +1,6 @@
-﻿using ScheduleDoctor.Core.Repos.Abstractions;
-using ScheduleDoctor.Persistence.EF;
+﻿using ScheduleDoctor.Persistence.EF;
 
-namespace ScheduleDoctor.Core.Repos
+namespace ScheduleDoctor.Core.Repos.Abstractions
 {
     public class RepoBase<T> : IRepo<T> where T : class
     {
@@ -26,7 +25,7 @@ namespace ScheduleDoctor.Core.Repos
 
         public Task<IEnumerable<T>> GetAllAsync()
         {
-            return (Task<IEnumerable<T>>)DbContext.Set<T>().AsEnumerable<T>();
+            return (Task<IEnumerable<T>>)DbContext.Set<T>().AsEnumerable();
         }
 
         public ValueTask<T?> GetByIdAsync(int id)

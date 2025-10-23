@@ -1,3 +1,6 @@
+using ScheduleDoctor.Core.Extensions;
+using ScheduleDoctor.Core.Services;
+using ScheduleDoctor.Persistence.EF;
 
 namespace ScheduleDoctor
 {
@@ -13,6 +16,12 @@ namespace ScheduleDoctor
             // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen();
+
+            builder.Services.AddDbContext<ScheduleDoctorDbContext>();
+            builder.Services.AddRepos();
+
+            builder.Services.AddTransient<AppointmentManager>();
+
 
             var app = builder.Build();
 

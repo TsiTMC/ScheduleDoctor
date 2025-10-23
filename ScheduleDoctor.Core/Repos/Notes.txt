@@ -1,0 +1,3 @@
+Adding concrete repos to allow custom logic for certain entities
+
+Auditing tables will be required for tracking changes of data that should be preserved.

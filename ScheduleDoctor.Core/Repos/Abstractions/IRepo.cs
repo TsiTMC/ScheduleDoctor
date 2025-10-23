@@ -1,12 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace ScheduleDoctor.Core.Repos.Abstractions
+﻿namespace ScheduleDoctor.Core.Repos.Abstractions
 {
-    internal interface IRepo<T>
+    // Using a repo pattern as the solution is not a large one at this point.
+    // For a more complex solution, CQRS pattern would may be better suited.
+    public interface IRepo<T>
     {
         ValueTask<T?> GetByIdAsync(int id);
         Task<IEnumerable<T>> GetAllAsync();
