@@ -11,7 +11,11 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScheduleDoctor.Domain", "Sc
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScheduleDoctor.Persistence", "ScheduleDoctor.Persistence\ScheduleDoctor.Persistence.csproj", "{E0836039-EBAB-436A-B1EB-64E89724EEF5}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "NewFolder1", "NewFolder1", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".Tests", ".Tests", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScheduleDoctor.Core.Test", "ScheduleDoctor.Core.Test\ScheduleDoctor.Core.Test.csproj", "{F3D6DBFD-870A-474B-A522-5578A71B06C1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScheduleDoctor.Test.Helpers", "ScheduleDoctor.Test.Helpers\ScheduleDoctor.Test.Helpers.csproj", "{AC7AC46B-253B-4529-B152-080DB97DA55B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -35,9 +39,21 @@ Global
 		{E0836039-EBAB-436A-B1EB-64E89724EEF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{E0836039-EBAB-436A-B1EB-64E89724EEF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{E0836039-EBAB-436A-B1EB-64E89724EEF5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F3D6DBFD-870A-474B-A522-5578A71B06C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3D6DBFD-870A-474B-A522-5578A71B06C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3D6DBFD-870A-474B-A522-5578A71B06C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3D6DBFD-870A-474B-A522-5578A71B06C1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AC7AC46B-253B-4529-B152-080DB97DA55B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC7AC46B-253B-4529-B152-080DB97DA55B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC7AC46B-253B-4529-B152-080DB97DA55B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC7AC46B-253B-4529-B152-080DB97DA55B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F3D6DBFD-870A-474B-A522-5578A71B06C1} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{AC7AC46B-253B-4529-B152-080DB97DA55B} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {E2FCFCB9-E85A-4855-97F8-1429D5402F18}
