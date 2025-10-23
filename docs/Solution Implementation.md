@@ -19,5 +19,12 @@ To be able to use the system to:
 
 
 
+## EF Setup
+
+Inside the WebApi I ran:
+dotnet ef migrations add InitialEFSetup --project ..\ScheduleDoctor.Persistence
+
+dotnet ef database update --project ..\ScheduleDoctor.Persistence
+
 
 
